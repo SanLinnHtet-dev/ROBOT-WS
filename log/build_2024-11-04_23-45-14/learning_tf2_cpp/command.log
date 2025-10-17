@@ -1,0 +1,2 @@
+Invoking command in '/home/acer/ros2/workspace/build/learning_tf2_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/learning_tf2_cpp -- -j8 -l8
+Invoked command in '/home/acer/ros2/workspace/build/learning_tf2_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/learning_tf2_cpp -- -j8 -l8

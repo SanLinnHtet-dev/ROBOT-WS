@@ -1,0 +1,375 @@
+[0.000000] (-) TimerEvent: {}
+[0.000213] (tutorial_interfaces) JobQueued: {'identifier': 'tutorial_interfaces', 'dependencies': OrderedDict()}
+[0.000461] (test) JobQueued: {'identifier': 'test', 'dependencies': OrderedDict([('tutorial_interfaces', '/home/acer/ros2/workspace/install/tutorial_interfaces')])}
+[0.000494] (tutorial_interfaces) JobStarted: {'identifier': 'tutorial_interfaces'}
+[0.008107] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'cmake'}
+[0.009028] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/acer/ros2/workspace/src/tutorial_interfaces', '-DCMAKE_BUILD_TYPE=RelWithDebInfo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/acer/ros2/workspace/install/tutorial_interfaces'], 'cwd': '/home/acer/ros2/workspace/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/acer/ros2/workspace'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/acer/ros2/workspace/src'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-b84c2109-1.94-main.sock'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', 'true'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2109,unix/acer:/tmp/.ICE-unix/2109'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('VSCODE_AMD_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/61de9e9f_b966_4dde_b7ec_bc557fb750af'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z5PXV2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fbc66872e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.1513'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/tutorial_interfaces'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/acer/.config/Code/CachedData/384ff7382de624fb94dbaf6da11977bba1ecd427'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('VSCODE_PID', '172703')]), 'shell': False}
+[0.023089] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099527] (-) TimerEvent: {}
+[0.117138] (tutorial_interfaces) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.121384] (tutorial_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.140786] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.142142] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.145727] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.151299] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.159023] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.198650] (tutorial_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.199612] (-) TimerEvent: {}
+[0.299902] (-) TimerEvent: {}
+[0.400202] (-) TimerEvent: {}
+[0.472807] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.500405] (-) TimerEvent: {}
+[0.600662] (-) TimerEvent: {}
+[0.700943] (-) TimerEvent: {}
+[0.796234] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.801034] (-) TimerEvent: {}
+[0.901302] (-) TimerEvent: {}
+[0.911410] (tutorial_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.929197] (tutorial_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[0.948974] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.949140] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[0.949215] (tutorial_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[0.974813] (tutorial_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.988587] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.989530] (tutorial_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.993357] (tutorial_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.001404] (-) TimerEvent: {}
+[1.026007] (tutorial_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[1.029994] (tutorial_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/acer/ros2/workspace/build/tutorial_interfaces\n'}
+[1.035638] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[1.036122] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'build'}
+[1.036631] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/acer/ros2/workspace/build/tutorial_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/acer/ros2/workspace/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/acer/ros2/workspace'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/acer/ros2/workspace/src'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-b84c2109-1.94-main.sock'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', 'true'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2109,unix/acer:/tmp/.ICE-unix/2109'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('VSCODE_AMD_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/61de9e9f_b966_4dde_b7ec_bc557fb750af'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z5PXV2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fbc66872e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.1513'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/tutorial_interfaces'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/acer/.config/Code/CachedData/384ff7382de624fb94dbaf6da11977bba1ecd427'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('VSCODE_PID', '172703')]), 'shell': False}
+[1.079935] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_generator_c\x1b[0m\n'}
+[1.088364] (tutorial_interfaces) StdoutLine: {'line': b'[  2%] Built target tutorial_interfaces__cpp\n'}
+[1.096666] (tutorial_interfaces) StdoutLine: {'line': b'[ 12%] Built target tutorial_interfaces__rosidl_generator_c\n'}
+[1.097665] (tutorial_interfaces) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_symlink_tutorial_interfaces\n'}
+[1.100475] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[1.103770] (-) TimerEvent: {}
+[1.104577] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[1.105061] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[1.109664] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[1.109958] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[1.113650] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[1.119083] (tutorial_interfaces) StdoutLine: {'line': b'[ 23%] Built target tutorial_interfaces__rosidl_typesupport_cpp\n'}
+[1.119345] (tutorial_interfaces) StdoutLine: {'line': b'[ 34%] Built target tutorial_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[1.120549] (tutorial_interfaces) StdoutLine: {'line': b'[ 55%] Built target tutorial_interfaces__rosidl_typesupport_c\n'}
+[1.120721] (tutorial_interfaces) StdoutLine: {'line': b'[ 55%] Built target tutorial_interfaces__rosidl_typesupport_introspection_c\n'}
+[1.121719] (tutorial_interfaces) StdoutLine: {'line': b'[ 65%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[1.128981] (tutorial_interfaces) StdoutLine: {'line': b'[ 76%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[1.164263] (tutorial_interfaces) StdoutLine: {'line': b'[ 76%] Built target tutorial_interfaces\n'}
+[1.196345] (tutorial_interfaces) StdoutLine: {'line': b'[ 78%] Built target tutorial_interfaces__py\n'}
+[1.203862] (-) TimerEvent: {}
+[1.213271] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_generator_py\x1b[0m\n'}
+[1.237258] (tutorial_interfaces) StdoutLine: {'line': b'[ 87%] Built target tutorial_interfaces__rosidl_generator_py\n'}
+[1.250909] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[1.252953] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[1.261885] (tutorial_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tutorial_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[1.272738] (tutorial_interfaces) StdoutLine: {'line': b'[ 91%] Built target tutorial_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[1.273064] (tutorial_interfaces) StdoutLine: {'line': b'[ 95%] Built target tutorial_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[1.278782] (tutorial_interfaces) StdoutLine: {'line': b'[100%] Built target tutorial_interfaces__rosidl_typesupport_c__pyext\n'}
+[1.303999] (-) TimerEvent: {}
+[1.342564] (tutorial_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[1.343221] (tutorial_interfaces) StdoutLine: {'line': b'writing tutorial_interfaces.egg-info/PKG-INFO\n'}
+[1.343469] (tutorial_interfaces) StdoutLine: {'line': b'writing dependency_links to tutorial_interfaces.egg-info/dependency_links.txt\n'}
+[1.343731] (tutorial_interfaces) StdoutLine: {'line': b'writing top-level names to tutorial_interfaces.egg-info/top_level.txt\n'}
+[1.346064] (tutorial_interfaces) StdoutLine: {'line': b"reading manifest file 'tutorial_interfaces.egg-info/SOURCES.txt'\n"}
+[1.346482] (tutorial_interfaces) StdoutLine: {'line': b"writing manifest file 'tutorial_interfaces.egg-info/SOURCES.txt'\n"}
+[1.368048] (tutorial_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_tutorial_interfaces_egg\n'}
+[1.380456] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[1.404112] (-) TimerEvent: {}
+[1.465569] (tutorial_interfaces) JobProgress: {'identifier': 'tutorial_interfaces', 'progress': 'install'}
+[1.472935] (tutorial_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/acer/ros2/workspace/build/tutorial_interfaces'], 'cwd': '/home/acer/ros2/workspace/build/tutorial_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/acer/ros2/workspace'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/acer/ros2/workspace/src'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-b84c2109-1.94-main.sock'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', 'true'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2109,unix/acer:/tmp/.ICE-unix/2109'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('VSCODE_AMD_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/61de9e9f_b966_4dde_b7ec_bc557fb750af'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z5PXV2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fbc66872e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.1513'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/tutorial_interfaces'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/acer/.config/Code/CachedData/384ff7382de624fb94dbaf6da11977bba1ecd427'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('VSCODE_PID', '172703')]), 'shell': False}
+[1.480096] (tutorial_interfaces) StdoutLine: {'line': b'-- Install configuration: "RelWithDebInfo"\n'}
+[1.480467] (tutorial_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.480684] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/ament_index/resource_index/rosidl_interfaces/tutorial_interfaces\n'}
+[1.480971] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__functions.h\n'}
+[1.481052] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__struct.h\n'}
+[1.481145] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__type_support.h\n'}
+[1.481357] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__functions.h\n'}
+[1.481628] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__struct.h\n'}
+[1.481736] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__type_support.h\n'}
+[1.481907] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/num.h\n'}
+[1.482027] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.482122] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/sphere.h\n'}
+[1.482193] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/add_three_ints.h\n'}
+[1.482276] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__functions.h\n'}
+[1.482365] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__struct.h\n'}
+[1.482488] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__type_support.h\n'}
+[1.482577] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/library_path.sh\n'}
+[1.482712] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/library_path.dsv\n'}
+[1.483278] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_c.h\n'}
+[1.483352] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_fastrtps_c.h\n'}
+[1.483464] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.483575] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[1.484088] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__builder.hpp\n'}
+[1.484229] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__struct.hpp\n'}
+[1.484332] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__traits.hpp\n'}
+[1.484440] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__builder.hpp\n'}
+[1.484551] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__struct.hpp\n'}
+[1.484664] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__traits.hpp\n'}
+[1.484806] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/num.hpp\n'}
+[1.484927] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/sphere.hpp\n'}
+[1.485029] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/add_three_ints.hpp\n'}
+[1.485133] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__builder.hpp\n'}
+[1.485233] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__struct.hpp\n'}
+[1.485348] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__traits.hpp\n'}
+[1.485905] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.485972] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.486077] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.486179] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.486552] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_introspection_c.h\n'}
+[1.486667] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_introspection_c.h\n'}
+[1.486775] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.486880] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_introspection_c.h\n'}
+[1.487546] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.487805] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.488058] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/include/tutorial_interfaces/tutorial_interfaces/srv/detail/add_three_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.488305] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/pythonpath.sh\n'}
+[1.488608] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/pythonpath.dsv\n'}
+[1.489251] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[1.489483] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[1.489701] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[1.489902] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[1.491178] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/__init__.py\n'}
+[1.491420] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[1.491631] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.491841] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/_tutorial_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.492049] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/libtutorial_interfaces__rosidl_generator_py.so\n'}
+[1.492295] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/__init__.py\n'}
+[1.492955] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_num.py\n'}
+[1.493129] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_num_s.c\n'}
+[1.493269] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_sphere.py\n'}
+[1.493345] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg/_sphere_s.c\n'}
+[1.493426] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/__init__.py\n'}
+[1.493752] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/_add_three_ints.py\n'}
+[1.494056] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv/_add_three_ints_s.c\n'}
+[1.494251] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.494443] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.494631] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.494968] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.495410] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.496019] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/tutorial_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.496211] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/msg/Num.idl\n'}
+[1.496392] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/msg/Sphere.idl\n'}
+[1.496675] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts.idl\n'}
+[1.496914] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/msg/Num.msg\n'}
+[1.497144] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/msg/Sphere.msg\n'}
+[1.497372] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts.srv\n'}
+[1.497665] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts_Request.msg\n'}
+[1.497868] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/srv/AddThreeInts_Response.msg\n'}
+[1.498114] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/ament_index/resource_index/package_run_dependencies/tutorial_interfaces\n'}
+[1.498360] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/ament_index/resource_index/parent_prefix_path/tutorial_interfaces\n'}
+[1.498635] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/ament_prefix_path.sh\n'}
+[1.498841] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/ament_prefix_path.dsv\n'}
+[1.499053] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/path.sh\n'}
+[1.499263] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/environment/path.dsv\n'}
+[1.499522] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.bash\n'}
+[1.499764] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.sh\n'}
+[1.499973] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.zsh\n'}
+[1.500220] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/local_setup.dsv\n'}
+[1.500424] (tutorial_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/package.dsv\n'}
+[1.504205] (-) TimerEvent: {}
+[1.509190] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/ament_index/resource_index/packages/tutorial_interfaces\n'}
+[1.509500] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[1.509716] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.509887] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.510154] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.510380] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.510673] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.510930] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.511168] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfacesConfig.cmake\n'}
+[1.511252] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfacesConfig-version.cmake\n'}
+[1.511375] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/package.xml\n'}
+[1.511605] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_c.so\n'}
+[1.511880] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[1.512144] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.512344] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[1.512622] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_c.so\n'}
+[1.512858] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[1.513099] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_typesupport_cpp.so\n'}
+[1.538628] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces'...\n"}
+[1.538793] (tutorial_interfaces) StdoutLine: {'line': b"Compiling '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/__init__.py'...\n"}
+[1.538879] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/msg'...\n"}
+[1.538937] (tutorial_interfaces) StdoutLine: {'line': b"Listing '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages/tutorial_interfaces/srv'...\n"}
+[1.543121] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/lib/libtutorial_interfaces__rosidl_generator_py.so\n'}
+[1.543315] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cExport.cmake\n'}
+[1.543385] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cExport-relwithdebinfo.cmake\n'}
+[1.543692] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.543741] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cExport-relwithdebinfo.cmake\n'}
+[1.543804] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_cppExport.cmake\n'}
+[1.544081] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.544132] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_typesupport_fastrtps_cppExport-relwithdebinfo.cmake\n'}
+[1.544473] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.544533] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cExport-relwithdebinfo.cmake\n'}
+[1.544783] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[1.544827] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cExport-relwithdebinfo.cmake\n'}
+[1.545083] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.545134] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_introspection_cppExport-relwithdebinfo.cmake\n'}
+[1.545382] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[1.545426] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/tutorial_interfaces__rosidl_typesupport_cppExport-relwithdebinfo.cmake\n'}
+[1.545699] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_pyExport.cmake\n'}
+[1.545753] (tutorial_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake/export_tutorial_interfaces__rosidl_generator_pyExport-relwithdebinfo.cmake\n'}
+[1.547578] (tutorial_interfaces) CommandEnded: {'returncode': 0}
+[1.604308] (-) TimerEvent: {}
+[1.641526] (tutorial_interfaces) JobEnded: {'identifier': 'tutorial_interfaces', 'rc': 0}
+[1.642692] (test) JobStarted: {'identifier': 'test'}
+[1.649889] (test) JobProgress: {'identifier': 'test', 'progress': 'cmake'}
+[1.651244] (test) JobProgress: {'identifier': 'test', 'progress': 'build'}
+[1.651793] (test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/acer/ros2/workspace/build/test', '--', '-j8', '-l8'], 'cwd': '/home/acer/ros2/workspace/build/test', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/acer/ros2/workspace'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/acer/ros2/workspace/src'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-b84c2109-1.94-main.sock'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', 'true'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2139'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2109,unix/acer:/tmp/.ICE-unix/2109'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('VSCODE_AMD_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/61de9e9f_b966_4dde_b7ec_bc557fb750af'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z5PXV2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fbc66872e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.1513'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/test'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/acer/.config/Code/CachedData/384ff7382de624fb94dbaf6da11977bba1ecd427'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('VSCODE_PID', '172703')]), 'shell': False}
+[1.686206] (test) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.704514] (-) TimerEvent: {}
+[1.781162] (test) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.788910] (test) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.804611] (-) TimerEvent: {}
+[1.810858] (test) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.812499] (test) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.816004] (test) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.821974] (test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.829675] (test) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.855571] (test) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.857483] (test) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.904806] (-) TimerEvent: {}
+[1.939100] (test) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.979822] (test) StdoutLine: {'line': b'-- Found tutorial_interfaces: 0.0.0 (/home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake)\n'}
+[1.997694] (test) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.004923] (-) TimerEvent: {}
+[2.047035] (test) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.047222] (test) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.047315] (test) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.047417] (test) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.047528] (test) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.047670] (test) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.048055] (test) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.048134] (test) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.048246] (test) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.049501] (test) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.063445] (test) StdoutLine: {'line': b'-- Generating done\n'}
+[2.065116] (test) StdoutLine: {'line': b'-- Build files have been written to: /home/acer/ros2/workspace/build/test\n'}
+[2.088839] (test) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target talker\x1b[0m\n'}
+[2.091545] (test) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target listener\x1b[0m\n'}
+[2.098733] (test) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/talker2.dir/src/pub_custom.cpp.o\x1b[0m\n'}
+[2.104050] (test) StdoutLine: {'line': b'[ 50%] Built target talker\n'}
+[2.104995] (-) TimerEvent: {}
+[2.106886] (test) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber.cpp.o\x1b[0m\n'}
+[2.205139] (-) TimerEvent: {}
+[2.305563] (-) TimerEvent: {}
+[2.405879] (-) TimerEvent: {}
+[2.506293] (-) TimerEvent: {}
+[2.606592] (-) TimerEvent: {}
+[2.707012] (-) TimerEvent: {}
+[2.807331] (-) TimerEvent: {}
+[2.907812] (-) TimerEvent: {}
+[3.008320] (-) TimerEvent: {}
+[3.108756] (-) TimerEvent: {}
+[3.209165] (-) TimerEvent: {}
+[3.309667] (-) TimerEvent: {}
+[3.409989] (-) TimerEvent: {}
+[3.510310] (-) TimerEvent: {}
+[3.610681] (-) TimerEvent: {}
+[3.711066] (-) TimerEvent: {}
+[3.811390] (-) TimerEvent: {}
+[3.911695] (-) TimerEvent: {}
+[4.011997] (-) TimerEvent: {}
+[4.112339] (-) TimerEvent: {}
+[4.161410] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/acer/ros2/workspace/src/test/src/pub_custom.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid MinimalPublisher::timer_callback()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.161637] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/acer/ros2/workspace/src/test/src/pub_custom.cpp:24:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstruct tutorial_interfaces::msg::Num_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.161728] (test) StderrLine: {'line': b'   24 |             msg.\x1b[01;31m\x1b[Kdata\x1b[m\x1b[K = this->count_++;\n'}
+[4.161809] (test) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.212569] (-) TimerEvent: {}
+[4.312974] (-) TimerEvent: {}
+[4.413302] (-) TimerEvent: {}
+[4.513641] (-) TimerEvent: {}
+[4.613966] (-) TimerEvent: {}
+[4.714384] (-) TimerEvent: {}
+[4.814689] (-) TimerEvent: {}
+[4.915007] (-) TimerEvent: {}
+[5.015326] (-) TimerEvent: {}
+[5.115625] (-) TimerEvent: {}
+[5.138462] (test) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/talker2.dir/build.make:76: CMakeFiles/talker2.dir/src/pub_custom.cpp.o] Error 1\n'}
+[5.138742] (test) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/talker2.dir/all] Error 2\n'}
+[5.138843] (test) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[5.215749] (-) TimerEvent: {}
+[5.316029] (-) TimerEvent: {}
+[5.416331] (-) TimerEvent: {}
+[5.516661] (-) TimerEvent: {}
+[5.616958] (-) TimerEvent: {}
+[5.717254] (-) TimerEvent: {}
+[5.817524] (-) TimerEvent: {}
+[5.917785] (-) TimerEvent: {}
+[6.018082] (-) TimerEvent: {}
+[6.118494] (-) TimerEvent: {}
+[6.218775] (-) TimerEvent: {}
+[6.319073] (-) TimerEvent: {}
+[6.419330] (-) TimerEvent: {}
+[6.519597] (-) TimerEvent: {}
+[6.619894] (-) TimerEvent: {}
+[6.720159] (-) TimerEvent: {}
+[6.820474] (-) TimerEvent: {}
+[6.920764] (-) TimerEvent: {}
+[7.021049] (-) TimerEvent: {}
+[7.121424] (-) TimerEvent: {}
+[7.221702] (-) TimerEvent: {}
+[7.322085] (-) TimerEvent: {}
+[7.422376] (-) TimerEvent: {}
+[7.522644] (-) TimerEvent: {}
+[7.622897] (-) TimerEvent: {}
+[7.723221] (-) TimerEvent: {}
+[7.823654] (-) TimerEvent: {}
+[7.924124] (-) TimerEvent: {}
+[8.024511] (-) TimerEvent: {}
+[8.124841] (-) TimerEvent: {}
+[8.225286] (-) TimerEvent: {}
+[8.325738] (-) TimerEvent: {}
+[8.426028] (-) TimerEvent: {}
+[8.526330] (-) TimerEvent: {}
+[8.626648] (-) TimerEvent: {}
+[8.726961] (-) TimerEvent: {}
+[8.827260] (-) TimerEvent: {}
+[8.927522] (-) TimerEvent: {}
+[9.027788] (-) TimerEvent: {}
+[9.128060] (-) TimerEvent: {}
+[9.228407] (-) TimerEvent: {}
+[9.328676] (-) TimerEvent: {}
+[9.429075] (-) TimerEvent: {}
+[9.529356] (-) TimerEvent: {}
+[9.629651] (-) TimerEvent: {}
+[9.729932] (-) TimerEvent: {}
+[9.830212] (-) TimerEvent: {}
+[9.930480] (-) TimerEvent: {}
+[10.030765] (-) TimerEvent: {}
+[10.131096] (-) TimerEvent: {}
+[10.231404] (-) TimerEvent: {}
+[10.331706] (-) TimerEvent: {}
+[10.431994] (-) TimerEvent: {}
+[10.532254] (-) TimerEvent: {}
+[10.632521] (-) TimerEvent: {}
+[10.732856] (-) TimerEvent: {}
+[10.833166] (-) TimerEvent: {}
+[10.933415] (-) TimerEvent: {}
+[11.033690] (-) TimerEvent: {}
+[11.133970] (-) TimerEvent: {}
+[11.234273] (-) TimerEvent: {}
+[11.334686] (-) TimerEvent: {}
+[11.434982] (-) TimerEvent: {}
+[11.535296] (-) TimerEvent: {}
+[11.635680] (-) TimerEvent: {}
+[11.735957] (-) TimerEvent: {}
+[11.836496] (-) TimerEvent: {}
+[11.936732] (-) TimerEvent: {}
+[12.037072] (-) TimerEvent: {}
+[12.137407] (-) TimerEvent: {}
+[12.237660] (-) TimerEvent: {}
+[12.338052] (-) TimerEvent: {}
+[12.438423] (-) TimerEvent: {}
+[12.538744] (-) TimerEvent: {}
+[12.639090] (-) TimerEvent: {}
+[12.739452] (-) TimerEvent: {}
+[12.762527] (test) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable listener\x1b[0m\n'}
+[12.839553] (-) TimerEvent: {}
+[12.942957] (-) TimerEvent: {}
+[13.031650] (test) StdoutLine: {'line': b'[ 83%] Built target listener\n'}
+[13.032779] (test) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[13.034731] (test) CommandEnded: {'returncode': 2}
+[13.043070] (-) TimerEvent: {}
+[13.069555] (test) JobEnded: {'identifier': 'test', 'rc': 2}
+[13.080280] (-) EventReactorShutdown: {}

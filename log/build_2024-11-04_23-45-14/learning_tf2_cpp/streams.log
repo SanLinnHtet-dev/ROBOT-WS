@@ -1,0 +1,10 @@
+[0.009s] Invoking command in '/home/acer/ros2/workspace/build/learning_tf2_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/learning_tf2_cpp -- -j8 -l8
+[0.034s] [31mCMake Error at CMakeLists.txt:69:
+[0.034s]   Parse error.  Expected a command name, got unquoted argument with text
+[0.034s]   "ament_target-dependencies".
+[0.034s] 
+[0.034s] [0m
+[0.034s] -- Configuring incomplete, errors occurred!
+[0.034s] See also "/home/acer/ros2/workspace/build/learning_tf2_cpp/CMakeFiles/CMakeOutput.log".
+[0.036s] gmake: *** [Makefile:390: cmake_check_build_system] Error 1
+[0.037s] Invoked command in '/home/acer/ros2/workspace/build/learning_tf2_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/learning_tf2_cpp -- -j8 -l8

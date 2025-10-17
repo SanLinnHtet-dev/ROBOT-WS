@@ -1,0 +1,109 @@
+[0.000000] (-) TimerEvent: {}
+[0.000217] (-) JobUnselected: {'identifier': 'service_test'}
+[0.000483] (-) JobUnselected: {'identifier': 'test'}
+[0.000521] (-) JobUnselected: {'identifier': 'tutorial_interfaces'}
+[0.000587] (learning_tf2_cpp) JobQueued: {'identifier': 'learning_tf2_cpp', 'dependencies': OrderedDict()}
+[0.000611] (learning_tf2_cpp) JobStarted: {'identifier': 'learning_tf2_cpp'}
+[0.009514] (learning_tf2_cpp) JobProgress: {'identifier': 'learning_tf2_cpp', 'progress': 'cmake'}
+[0.010991] (learning_tf2_cpp) JobProgress: {'identifier': 'learning_tf2_cpp', 'progress': 'build'}
+[0.011068] (learning_tf2_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/acer/ros2/workspace/build/learning_tf2_cpp', '--', '-j8', '-l8'], 'cwd': '/home/acer/ros2/workspace/build/learning_tf2_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('OLDPWD', '/home/acer'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('SYSTEMD_EXEC_PID', '1140804'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2103,unix/acer:/tmp/.ICE-unix/2103'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/082eb627_830b_41a8_80be_3b5b04cc0247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OS1EW2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.6912'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/learning_tf2_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ROS2/workspace/install/test:/opt/ros/humble')]), 'shell': False}
+[0.032978] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099833] (-) TimerEvent: {}
+[0.132491] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.149867] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.151206] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.154664] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.160757] (learning_tf2_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.170774] (learning_tf2_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.197861] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199905] (-) TimerEvent: {}
+[0.221095] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.222784] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300023] (-) TimerEvent: {}
+[0.304888] (learning_tf2_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.337686] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found tf2: 0.25.8 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.343269] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.8 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.400148] (-) TimerEvent: {}
+[0.420238] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found turtlesim: 1.4.2 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[0.430018] (learning_tf2_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.494345] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.494685] (learning_tf2_cpp) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.494768] (learning_tf2_cpp) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.495129] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.495647] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.496015] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.496781] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.496887] (learning_tf2_cpp) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.497019] (learning_tf2_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.497948] (learning_tf2_cpp) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.500257] (-) TimerEvent: {}
+[0.512493] (learning_tf2_cpp) StdoutLine: {'line': b'-- Generating done\n'}
+[0.513601] (learning_tf2_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/acer/ros2/workspace/build/learning_tf2_cpp\n'}
+[0.535117] (learning_tf2_cpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target static_br\x1b[0m\n'}
+[0.537273] (learning_tf2_cpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target listener\x1b[0m\n'}
+[0.537509] (learning_tf2_cpp) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target turtle_tf2_broadcaster\x1b[0m\n'}
+[0.545629] (learning_tf2_cpp) StdoutLine: {'line': b'[ 37%] Built target static_br\n'}
+[0.545803] (learning_tf2_cpp) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/fixed_frame_tf2_br.dir/src/fixed_frame_tf2_br.cpp.o\x1b[0m\n'}
+[0.552262] (learning_tf2_cpp) StdoutLine: {'line': b'[ 62%] Built target turtle_tf2_broadcaster\n'}
+[0.552437] (learning_tf2_cpp) StdoutLine: {'line': b'[ 87%] Built target listener\n'}
+[0.600371] (-) TimerEvent: {}
+[0.700802] (-) TimerEvent: {}
+[0.801086] (-) TimerEvent: {}
+[0.901508] (-) TimerEvent: {}
+[1.001812] (-) TimerEvent: {}
+[1.102130] (-) TimerEvent: {}
+[1.202411] (-) TimerEvent: {}
+[1.302717] (-) TimerEvent: {}
+[1.403025] (-) TimerEvent: {}
+[1.503418] (-) TimerEvent: {}
+[1.603702] (-) TimerEvent: {}
+[1.704003] (-) TimerEvent: {}
+[1.804306] (-) TimerEvent: {}
+[1.904632] (-) TimerEvent: {}
+[2.004898] (-) TimerEvent: {}
+[2.105189] (-) TimerEvent: {}
+[2.205586] (-) TimerEvent: {}
+[2.305858] (-) TimerEvent: {}
+[2.406255] (-) TimerEvent: {}
+[2.506564] (-) TimerEvent: {}
+[2.606838] (-) TimerEvent: {}
+[2.707107] (-) TimerEvent: {}
+[2.807507] (-) TimerEvent: {}
+[2.907761] (-) TimerEvent: {}
+[3.008040] (-) TimerEvent: {}
+[3.108303] (-) TimerEvent: {}
+[3.208664] (-) TimerEvent: {}
+[3.308958] (-) TimerEvent: {}
+[3.322481] (learning_tf2_cpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fixed_frame_tf2_br\x1b[0m\n'}
+[3.409067] (-) TimerEvent: {}
+[3.471216] (learning_tf2_cpp) StdoutLine: {'line': b'[100%] Built target fixed_frame_tf2_br\n'}
+[3.479227] (learning_tf2_cpp) CommandEnded: {'returncode': 0}
+[3.507238] (learning_tf2_cpp) JobProgress: {'identifier': 'learning_tf2_cpp', 'progress': 'install'}
+[3.509167] (-) TimerEvent: {}
+[3.512731] (learning_tf2_cpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/acer/ros2/workspace/build/learning_tf2_cpp'], 'cwd': '/home/acer/ros2/workspace/build/learning_tf2_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'acer'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/acer'), ('OLDPWD', '/home/acer'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_NODEJS_ORG_MIRROR', 'https://nodejs.org/dist'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('SYSTEMD_EXEC_PID', '1140804'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/acer/.nvm'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/acer/ros2/workspace/install:/home/acer/ROS2/workspace/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'acer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'acer'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/bin/git:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin/php:/snap/bin:/home/acer/Android/Sdk/emulator:/home/acer/Android/Sdk/platform-tools'), ('SESSION_MANAGER', 'local/acer:@/tmp/.ICE-unix/2103,unix/acer:/tmp/.ICE-unix/2103'), ('NVM_IOJS_ORG_MIRROR', 'https://iojs.org/dist'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/082eb627_830b_41a8_80be_3b5b04cc0247'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.OS1EW2'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.6912'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ROS2/workspace/install/test:/opt/ros/humble'), ('SHELL', '/usr/bin/zsh'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/acer/ros2/workspace/build/learning_tf2_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('ANDROID_HOME', '/home/acer/Android/Sdk'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/acer/ros2/workspace/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('NVM_RC_VERSION', ''), ('CMAKE_PREFIX_PATH', '/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ROS2/workspace/install/test:/opt/ros/humble')]), 'shell': False}
+[3.519275] (learning_tf2_cpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.519477] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/lib/learning_tf2_cpp/static_br\n'}
+[3.519649] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/lib/learning_tf2_cpp/listener\n'}
+[3.520008] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/lib/learning_tf2_cpp/turtle_tf2_broadcaster\n'}
+[3.520141] (learning_tf2_cpp) StdoutLine: {'line': b'-- Installing: /home/acer/ros2/workspace/install/learning_tf2_cpp/lib/learning_tf2_cpp/fixed_frame_tf2_br\n'}
+[3.521245] (learning_tf2_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/acer/ros2/workspace/install/learning_tf2_cpp/lib/learning_tf2_cpp/fixed_frame_tf2_br" to ""\n'}
+[3.521356] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/launch\n'}
+[3.521392] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/launch/turtle_tf2_demo.launch.py\n'}
+[3.521521] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/ament_index/resource_index/package_run_dependencies/learning_tf2_cpp\n'}
+[3.521652] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/ament_index/resource_index/parent_prefix_path/learning_tf2_cpp\n'}
+[3.521760] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/environment/ament_prefix_path.sh\n'}
+[3.521856] (learning_tf2_cpp) StdoutLine: {'line': b'-- Installing: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/environment/ament_prefix_path.dsv\n'}
+[3.522198] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/environment/path.sh\n'}
+[3.522423] (learning_tf2_cpp) StdoutLine: {'line': b'-- Installing: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/environment/path.dsv\n'}
+[3.522591] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/local_setup.bash\n'}
+[3.522731] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/local_setup.sh\n'}
+[3.522892] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/local_setup.zsh\n'}
+[3.523014] (learning_tf2_cpp) StdoutLine: {'line': b'-- Installing: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/local_setup.dsv\n'}
+[3.523231] (learning_tf2_cpp) StdoutLine: {'line': b'-- Installing: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/package.dsv\n'}
+[3.523547] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/ament_index/resource_index/packages/learning_tf2_cpp\n'}
+[3.523686] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/cmake/learning_tf2_cppConfig.cmake\n'}
+[3.523721] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/cmake/learning_tf2_cppConfig-version.cmake\n'}
+[3.523750] (learning_tf2_cpp) StdoutLine: {'line': b'-- Up-to-date: /home/acer/ros2/workspace/install/learning_tf2_cpp/share/learning_tf2_cpp/package.xml\n'}
+[3.524934] (learning_tf2_cpp) CommandEnded: {'returncode': 0}
+[3.568097] (learning_tf2_cpp) JobEnded: {'identifier': 'learning_tf2_cpp', 'rc': 0}
+[3.568605] (-) EventReactorShutdown: {}

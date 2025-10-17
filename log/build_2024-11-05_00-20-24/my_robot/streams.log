@@ -1,0 +1,22 @@
+[0.014s] Invoking command in '/home/acer/ros2/workspace/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/workspace/src/my_robot -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/workspace/install/my_robot
+[0.025s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.367s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.367s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[0.367s]   asked CMake to find a package configuration file provided by "xacro", but
+[0.367s]   CMake did not find one.
+[0.367s] 
+[0.368s]   Could not find a package configuration file provided by "xacro" with any of
+[0.368s]   the following names:
+[0.368s] 
+[0.368s]     xacroConfig.cmake
+[0.368s]     xacro-config.cmake
+[0.368s] 
+[0.368s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[0.368s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[0.368s]   provides a separate development package or SDK, be sure it has been
+[0.368s]   installed.
+[0.368s] 
+[0.368s] [0m
+[0.368s] -- Configuring incomplete, errors occurred!
+[0.368s] See also "/home/acer/ros2/workspace/build/my_robot/CMakeFiles/CMakeOutput.log".
+[0.374s] Invoked command in '/home/acer/ros2/workspace/build/my_robot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/workspace/src/my_robot -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/workspace/install/my_robot

@@ -1,0 +1,20 @@
+[0.013s] Invoking command in '/home/acer/ros2/workspace/build/service_test': CMAKE_PREFIX_PATH=/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/service_test:/home/acer/ros2/workspace/install/learning_tf2_cpp:/home/acer/ROS2/workspace/install/test:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/service_test -- -j8 -l8
+[0.048s] Invoked command in '/home/acer/ros2/workspace/build/service_test' returned '0': CMAKE_PREFIX_PATH=/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/service_test:/home/acer/ros2/workspace/install/learning_tf2_cpp:/home/acer/ROS2/workspace/install/test:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/service_test -- -j8 -l8
+[0.065s] Invoking command in '/home/acer/ros2/workspace/build/service_test': CMAKE_PREFIX_PATH=/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/service_test:/home/acer/ros2/workspace/install/learning_tf2_cpp:/home/acer/ROS2/workspace/install/test:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/service_test
+[0.072s] -- Install configuration: ""
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/package_run_dependencies/service_test
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/parent_prefix_path/service_test
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/environment/ament_prefix_path.sh
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/environment/ament_prefix_path.dsv
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/environment/path.sh
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/environment/path.dsv
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.bash
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.sh
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.zsh
+[0.072s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.dsv
+[0.073s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/package.dsv
+[0.073s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/packages/service_test
+[0.073s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/cmake/service_testConfig.cmake
+[0.073s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/cmake/service_testConfig-version.cmake
+[0.073s] -- Up-to-date: /home/acer/ros2/workspace/install/service_test/share/service_test/package.xml
+[0.074s] Invoked command in '/home/acer/ros2/workspace/build/service_test' returned '0': CMAKE_PREFIX_PATH=/home/acer/ros2/workspace/install/tutorial_interfaces:/home/acer/ros2/workspace/install/test:/home/acer/ros2/workspace/install/service_test:/home/acer/ros2/workspace/install/learning_tf2_cpp:/home/acer/ROS2/workspace/install/test:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/service_test

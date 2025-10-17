@@ -1,0 +1,26 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/acer/ros2/workspace/install/tutorial_interfaces/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/acer/ros2/workspace/src/learning_tf2_cpp/include/**",
+        "/home/acer/ros2/workspace/src/my_robot/include/**",
+        "/home/acer/ros2/workspace/src/service_test/include/**",
+        "/home/acer/ros2/workspace/src/test/include/**",
+        "/home/acer/ros2/workspace/src/tutorial_interfaces/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,8 @@
+{
+  "package_name": "tutorial_interfaces",
+  "non_idl_tuples": [
+    "/home/acer/ros2/workspace/src/tutorial_interfaces:msg/Num.msg",
+    "/home/acer/ros2/workspace/src/tutorial_interfaces:msg/Sphere.msg",
+    "/home/acer/ros2/workspace/src/tutorial_interfaces:srv/AddThreeInts.srv"
+  ]
+}

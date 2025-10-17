@@ -1,0 +1,65 @@
+[0.010s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[0.035s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.144s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.152s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.177s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.179s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.183s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.190s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.202s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.229s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.230s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.304s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.344s] -- Found tutorial_interfaces: 0.0.0 (/home/acer/ros2/workspace/install/tutorial_interfaces/share/tutorial_interfaces/cmake)
+[0.364s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.423s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.423s] -- Configured cppcheck include dirs: 
+[0.423s] -- Configured cppcheck exclude dirs and/or files: 
+[0.423s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.423s] -- Added test 'lint_cmake' to check CMake code style
+[0.424s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.424s] -- Added test 'uncrustify' to check C / C++ code style
+[0.424s] -- Configured uncrustify additional arguments: 
+[0.424s] -- Added test 'xmllint' to check XML markup files
+[0.425s] -- Configuring done
+[0.439s] -- Generating done
+[0.440s] -- Build files have been written to: /home/acer/ros2/workspace/build/test
+[0.463s] [35m[1mConsolidate compiler generated dependencies of target talker2[0m
+[0.463s] [35m[1mConsolidate compiler generated dependencies of target talker[0m
+[0.464s] [35m[1mConsolidate compiler generated dependencies of target listener[0m
+[0.473s] [ 12%] [32mBuilding CXX object CMakeFiles/listener2.dir/src/sub_custom.cpp.o[0m
+[0.475s] [ 25%] [32mBuilding CXX object CMakeFiles/talker2.dir/src/pub_custom.cpp.o[0m
+[0.481s] [ 37%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber.cpp.o[0m
+[0.483s] [ 62%] Built target talker
+[10.669s] [ 75%] [32m[1mLinking CXX executable talker2[0m
+[10.887s] [ 75%] Built target talker2
+[13.941s] [ 87%] [32m[1mLinking CXX executable listener[0m
+[14.245s] [ 87%] Built target listener
+[15.812s] [100%] [32m[1mLinking CXX executable listener2[0m
+[16.013s] [100%] Built target listener2
+[16.024s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[16.054s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test
+[16.059s] -- Install configuration: "RelWithDebInfo"
+[16.059s] -- Execute custom install script
+[16.059s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/lib/test/talker
+[16.059s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/lib/test/talker2
+[16.060s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/lib/test/listener
+[16.060s] -- Symlinking: /home/acer/ros2/workspace/install/test/lib/test/listener2
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/launch/multi.launch.py
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/launch/single.launch.py
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/package_run_dependencies/test
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/parent_prefix_path/test
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.sh
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.dsv
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/path.sh
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/path.dsv
+[16.066s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.bash
+[16.067s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.sh
+[16.067s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.zsh
+[16.067s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.dsv
+[16.067s] -- Symlinking: /home/acer/ros2/workspace/install/test/share/test/package.dsv
+[16.076s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/packages/test
+[16.076s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig.cmake
+[16.076s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig-version.cmake
+[16.077s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/package.xml
+[16.079s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test

@@ -1,0 +1,1 @@
+/home/acer/ros2/workspace/build/tutorial_interfaces/rosidl_generator_py/tutorial_interfaces/msg/_num_s.c

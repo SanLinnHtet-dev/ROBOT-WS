@@ -1,0 +1,15 @@
+/home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/package_run_dependencies/service_test
+/home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/parent_prefix_path/service_test
+/home/acer/ros2/workspace/install/service_test/share/service_test/environment/ament_prefix_path.sh
+/home/acer/ros2/workspace/install/service_test/share/service_test/environment/ament_prefix_path.dsv
+/home/acer/ros2/workspace/install/service_test/share/service_test/environment/path.sh
+/home/acer/ros2/workspace/install/service_test/share/service_test/environment/path.dsv
+/home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.bash
+/home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.sh
+/home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.zsh
+/home/acer/ros2/workspace/install/service_test/share/service_test/local_setup.dsv
+/home/acer/ros2/workspace/install/service_test/share/service_test/package.dsv
+/home/acer/ros2/workspace/install/service_test/share/ament_index/resource_index/packages/service_test
+/home/acer/ros2/workspace/install/service_test/share/service_test/cmake/service_testConfig.cmake
+/home/acer/ros2/workspace/install/service_test/share/service_test/cmake/service_testConfig-version.cmake
+/home/acer/ros2/workspace/install/service_test/share/service_test/package.xml

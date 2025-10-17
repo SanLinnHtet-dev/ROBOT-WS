@@ -1,0 +1,1 @@
+/home/acer/ros2/workspace/build/tutorial_interfaces/rosidl_generator_py/tutorial_interfaces/srv/__init__.py

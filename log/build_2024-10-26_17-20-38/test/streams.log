@@ -1,0 +1,33 @@
+[0.008s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target talker2[0m
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target listener[0m
+[0.062s] [ 33%] Built target talker
+[0.063s] [ 50%] [32mBuilding CXX object CMakeFiles/talker2.dir/src/pub_custom.cpp.o[0m
+[0.069s] [ 83%] Built target listener
+[5.083s] [100%] [32m[1mLinking CXX executable talker2[0m
+[5.313s] [100%] Built target talker2
+[5.343s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[5.380s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test
+[5.388s] -- Install configuration: "RelWithDebInfo"
+[5.388s] -- Execute custom install script
+[5.389s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/lib/test/talker
+[5.389s] -- Symlinking: /home/acer/ros2/workspace/install/test/lib/test/talker2
+[5.400s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/lib/test/listener
+[5.400s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/launch/multi.launch.py
+[5.401s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/launch/single.launch.py
+[5.401s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/package_run_dependencies/test
+[5.401s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/parent_prefix_path/test
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.sh
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.dsv
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/path.sh
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/environment/path.dsv
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.bash
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.sh
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.zsh
+[5.402s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/local_setup.dsv
+[5.402s] -- Symlinking: /home/acer/ros2/workspace/install/test/share/test/package.dsv
+[5.412s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/packages/test
+[5.412s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig.cmake
+[5.413s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig-version.cmake
+[5.413s] -- Up-to-date symlink: /home/acer/ros2/workspace/install/test/share/test/package.xml
+[5.416s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test

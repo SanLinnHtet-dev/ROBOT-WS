@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/acer/ros2/workspace/build/test/talker" "/home/acer/ros2/workspace/build/test/talker2" "/home/acer/ros2/workspace/build/test/listener" "/home/acer/ros2/workspace/build/test/listener2" "TARGETS" "talker" "talker2" "listener" "listener2" "DESTINATION" "lib/test")

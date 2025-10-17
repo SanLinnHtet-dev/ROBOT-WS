@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:13 (rosidl_genetrate_interfaces):
+  Unknown CMake command "rosidl_genetrate_interfaces".
+
+[0m

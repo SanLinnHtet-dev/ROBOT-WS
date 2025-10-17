@@ -1,0 +1,24 @@
+[0.013s] Invoking command in '/home/acer/ros2/workspace/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/workspace/src/my_robot -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/workspace/install/my_robot
+[0.021s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.247s] -- Found xacro: 2.0.8 (/opt/ros/humble/share/xacro/cmake)
+[0.255s] -- Found rviz2: 11.2.13 (/opt/ros/humble/share/rviz2/cmake)
+[0.273s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[0.275s]   By not providing "Findjoint-state_publisher.cmake" in CMAKE_MODULE_PATH
+[0.275s]   this project has asked CMake to find a package configuration file provided
+[0.275s]   by "joint-state_publisher", but CMake did not find one.
+[0.275s] 
+[0.275s]   Could not find a package configuration file provided by
+[0.275s]   "joint-state_publisher" with any of the following names:
+[0.275s] 
+[0.275s]     joint-state_publisherConfig.cmake
+[0.275s]     joint-state_publisher-config.cmake
+[0.276s] 
+[0.276s]   Add the installation prefix of "joint-state_publisher" to CMAKE_PREFIX_PATH
+[0.276s]   or set "joint-state_publisher_DIR" to a directory containing one of the
+[0.276s]   above files.  If "joint-state_publisher" provides a separate development
+[0.276s]   package or SDK, be sure it has been installed.
+[0.276s] 
+[0.276s] [0m
+[0.276s] -- Configuring incomplete, errors occurred!
+[0.276s] See also "/home/acer/ros2/workspace/build/my_robot/CMakeFiles/CMakeOutput.log".
+[0.284s] Invoked command in '/home/acer/ros2/workspace/build/my_robot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/acer/ros2/workspace/src/my_robot -DCMAKE_INSTALL_PREFIX=/home/acer/ros2/workspace/install/my_robot

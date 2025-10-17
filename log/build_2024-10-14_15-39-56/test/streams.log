@@ -1,0 +1,26 @@
+[0.007s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target talker[0m
+[0.056s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher.cpp.o[0m
+[3.049s] [100%] [32m[1mLinking CXX executable talker[0m
+[3.199s] [100%] Built target talker
+[3.208s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/acer/ros2/workspace/build/test -- -j8 -l8
+[3.239s] Invoking command in '/home/acer/ros2/workspace/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test
+[3.244s] -- Install configuration: ""
+[3.244s] -- Installing: /home/acer/ros2/workspace/install/test/lib/test/talker
+[3.245s] -- Set runtime path of "/home/acer/ros2/workspace/install/test/lib/test/talker" to ""
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/package_run_dependencies/test
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/parent_prefix_path/test
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.sh
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/environment/ament_prefix_path.dsv
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/environment/path.sh
+[3.245s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/environment/path.dsv
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/local_setup.bash
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/local_setup.sh
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/local_setup.zsh
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/local_setup.dsv
+[3.246s] -- Installing: /home/acer/ros2/workspace/install/test/share/test/package.dsv
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/ament_index/resource_index/packages/test
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig.cmake
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/cmake/testConfig-version.cmake
+[3.246s] -- Up-to-date: /home/acer/ros2/workspace/install/test/share/test/package.xml
+[3.247s] Invoked command in '/home/acer/ros2/workspace/build/test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/acer/ros2/workspace/build/test
